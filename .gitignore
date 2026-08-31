@@ -1,0 +1,23 @@
+data/
+figures/
+loggings/
+memory_bank/
+new_loggings_prm/
+outputs/
+postgre_table_dumps/
+result_plot_phase1.png
+result_plot_phase2.png
+tensorboard_log/
+topick_artifacts/
+wandb/
+src/memory/memories/
+
+# --- clean-repo additions ---
+.DS_Store
+*.zip
+checkpoints/
+!checkpoints/.gitkeep
+!checkpoints/README.md
+__pycache__/
+*.pyc
+diff.patch
